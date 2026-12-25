@@ -1,7 +1,7 @@
 # ext-barbora
 show cheapest by default barbora
 
-<a href="https://go8.eu/app/barbora-url-modifier"><img src=".github/go8-firefox-chromium.svg" alt="Download from go8 for Firefox and Chromium" height="48"></a>
+<a href="https://go8.eu/app/barbora-url-modifier"><img src="https://go8.eu/badge/barbora-url-modifier.svg" alt="Download from go8" height="48"></a>
 
 Get it from go8: https://go8.eu/app/barbora-url-modifier  
 
