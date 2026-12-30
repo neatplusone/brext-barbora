@@ -1,23 +1,22 @@
 {
     "manifest_version": 3,
     "name": "Barbora URL Modifier",
-    "version": "2.1",
+    "version": "2.2",
     "description": "Automatically appends 'sort=priceAsc' to URLs except the excluded ones.",
-    "permissions": [
-        "webNavigation",
-        "tabs"
-    ],
-    "background": {
-        "service_worker": "background.js"
+    "icons": {
+        "16": "icon-16.png",
+        "48": "icon-48.png",
+        "128": "icon-128.png"
     },
     "content_scripts": [
         {
-            "matches": ["*://*.barbora.lt/*"],
-            "js": ["content.js"],
+            "matches": [
+                "*://*.barbora.lt/*"
+            ],
+            "js": [
+                "content.js"
+            ],
             "run_at": "document_start"
         }
-    ],
-    "host_permissions": [
-        "*://*.barbora.lt/*"
     ]
 }
